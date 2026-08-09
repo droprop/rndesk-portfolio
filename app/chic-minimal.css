@@ -1,0 +1,32 @@
+.chic-minimal .site-header {
+  border-top: 0;
+  border-bottom: 0;
+  color: #f4f5f3;
+  background: #202320;
+  box-shadow: 0 0 0 100vmax #202320;
+  clip-path: inset(0 -100vmax);
+}
+
+.chic-minimal .site-header nav {
+  color: #b9bdb9;
+}
+
+.chic-minimal .site-header a:hover {
+  color: #fff;
+}
+
+.chic-minimal footer {
+  border-top: 0;
+  color: #b9bdb9;
+  background: #202320;
+  box-shadow: 0 0 0 100vmax #202320;
+  clip-path: inset(0 -100vmax);
+}
+
+.chic-minimal footer p:nth-child(2) {
+  color: #fff;
+}
+
+.chic-minimal footer a:hover {
+  color: #fff;
+}
