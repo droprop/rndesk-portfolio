@@ -123,7 +123,7 @@ test("keeps product artwork and phone screens as separate responsive assets", as
   assert.match(page, /個人で作ったものと、そのとき使った技術/);
   assert.match(page, /id="about"/);
   assert.match(page, /問題や課題をはっきりさせ、そこから始める/);
-  assert.match(page, /システムを作ることは、解決方法のひとつ/);
+  assert.match(page, /システムを作ることは解決方法のひとつ/);
   assert.match(page, /気になったものは実際に触り、使い心地や特徴を確かめる/);
   assert.match(page, /AIコーディングツールを実際に使うことを目的に/);
   assert.match(page, /Google、OpenAI、Anthropic/);
@@ -138,7 +138,8 @@ test("keeps product artwork and phone screens as separate responsive assets", as
   assert.doesNotMatch(page, /Build details/);
   assert.match(page, /Selected Experience/);
   assert.match(page, /<strong>12\+ years<\/strong>/);
-  assert.match(page, /Data Platform \/ GenAI/);
+  assert.match(page, /System Design \/ GenAI/);
+  assert.match(page, /DynamoDB/);
   assert.match(page, /JavaScript/);
   assert.match(page, /Shell Script/);
   assert.doesNotMatch(page, /Google Workspace/);

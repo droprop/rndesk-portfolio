@@ -8,7 +8,7 @@ const projects = [
     host: "kondateboard.rndesk.com",
     year: "2026",
     description:
-      "Google Antigravityを使ってみるために作った、浦安市の学校給食を見やすくするWebアプリです。題材は、身近で、ほかにも困っている人がいそうなものを選びました。毎月公開される献立PDFを取得し、GeminiとOpenCVで構造化して、学校や日付から見られる形にしています。",
+      "Google Antigravityを使ってみるために作った、浦安市の学校給食を見やすくするWebアプリです。題材は身近で、ほかにも困っている人がいそうなものを選びました。毎月公開される献立PDFを取得し、GeminiとOpenCVで構造化して、学校や日付から見られる形にしています。",
     tools: [
       "Google Antigravity",
       "Next.js",
@@ -95,7 +95,7 @@ const projects = [
     host: "kamon.rndesk.com",
     year: "2026",
     description:
-      "Claude Fable 5が気になり、リリースされたその日に、Claude Codeで作って公開しました。名前を入れると、同じ名前からは毎回同じ家紋風の紋様が生まれます。実用性はほぼありませんが、Fable 5をまず一度使ってみるために作りました。",
+      "Claude Fable 5が気になり、リリースされたその日にClaude Codeで作って公開しました。名前を入れると、同じ名前からは毎回同じ家紋風の紋様が生まれます。実用性はほぼありませんが、Fable 5をまず一度使ってみるために作りました。",
     tools: [
       "Claude Code",
       "Claude Fable 5",
@@ -133,17 +133,17 @@ const projects = [
 const history = [
   { years: "2017—2021", role: "Web Application Development", note: "Freelance" },
   { years: "2021—2024", role: "Software Engineering", note: "Data" },
-  { years: "2024—", role: "System Planning / DX", note: "Data Platform / GenAI" },
+  { years: "2024—", role: "System Planning / DX", note: "System Design / GenAI" },
 ] as const;
 
 const skillGroups = [
   {
     label: "Languages",
-    items: ["Java", "Kotlin", "JavaScript", "Python", "Ruby", "SQL", "Shell Script"],
+    items: ["Java", "Ruby", "JavaScript", "SQL", "Shell Script", "Python", "Kotlin"],
   },
   {
     label: "Database",
-    items: ["Oracle", "PostgreSQL"],
+    items: ["Oracle", "PostgreSQL", "DynamoDB"],
   },
   {
     label: "Environment",
@@ -160,7 +160,7 @@ const skillGroups = [
     label: "Experience",
     items: [
       "System Planning / DX",
-      "Data Platform / GenAI",
+      "System Design / GenAI",
       "Web Applications",
       "Batch Processing",
       "Data Processing",
@@ -223,10 +223,10 @@ export default function Home() {
           <h2 id="about-title">About</h2>
           <div className="about-copy">
             <p>
-              業務システムの開発やデータ処理、保守・運用を経験し、今はシステム企画、DX、データ基盤、生成AIに取り組んでいます。仕事では、問題や課題をはっきりさせ、そこから始めるようにしています。システムを作ることは、解決方法のひとつだと思っています。
+              業務システムの開発やデータ処理、保守・運用を経験し、今はシステム企画やDXの領域で、設計から生成AIを使ったツールの内製開発、導入まで取り組んでいます。仕事では問題や課題をはっきりさせ、そこから始めるようにしています。システムを作ることは解決方法のひとつだと思っています。
             </p>
             <p>
-              個人では、気になったものは実際に触り、使い心地や特徴を確かめるようにしています。ここに載せているものは、AIコーディングツールを実際に使うことを目的に作り、公開後も必要に応じて更新しています。
+              個人では、気になったものは実際に触り、使い心地や特徴を確かめるようにしています。ここに載せているものはAIコーディングツールを実際に使うことを目的に作り、公開後も必要に応じて更新しています。
             </p>
             <div className="profile-links" aria-label="外部プロフィール">
               {profileLinks.map((link) => (
@@ -316,7 +316,7 @@ export default function Home() {
             <div>
               <h2 id="practice-title">制作と公開</h2>
               <p>
-                AIコーディングツールは、主要なものを自分で使っておくことが大切だと考え、Google、OpenAI、Anthropicの各ツールを使いました。公開先も、プロジェクトごとに異なるサービスを選んでいます。
+                AIコーディングツールは主要なものを自分で使っておくことが大切だと考え、Google、OpenAI、Anthropicの各ツールを使いました。公開先もプロジェクトごとに異なるサービスを選んでいます。
               </p>
             </div>
           </header>
