@@ -1,6 +1,6 @@
 # RN Desk
 
-[rndesk.com](https://rndesk.com/) のソースコードです。
+[rndesk.day](https://rndesk.day/) のソースコードです。
 
 個人で制作したWebサービスと、各制作で試した技術をまとめたポートフォリオサイトです。
 
@@ -38,10 +38,10 @@ npm run lint
 
 ## デプロイ
 
-Cloudflareへのログイン後、次のコマンドでビルドから `rndesk.com` へのデプロイまで行います。
+Cloudflareへのログイン後、次のコマンドでビルドから `rndesk.day` へのデプロイまで行います。
 
 ```bash
 npm run deploy:rndesk
 ```
 
-公開先: <https://rndesk.com/>
+公開先: <https://rndesk.day/>

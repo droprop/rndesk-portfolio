@@ -4,8 +4,8 @@ import "./chic-minimal.css";
 const projects = [
   {
     name: "こんだてボード",
-    href: "https://kondateboard.rndesk.com/",
-    host: "kondateboard.rndesk.com",
+    href: "https://kondateboard.rndesk.day/",
+    host: "kondateboard.rndesk.day",
     year: "2026",
     description:
       "Google Antigravityを使ってみるために作った、浦安市の学校給食を見やすくするWebアプリです。題材は身近で、ほかにも困っている人がいそうなものを選びました。毎月公開される献立PDFを取得し、GeminiとOpenCVで構造化して、学校や日付から見られる形にしています。",
@@ -47,8 +47,8 @@ const projects = [
   },
   {
     name: "Mado",
-    href: "https://mado.rndesk.com/",
-    host: "mado.rndesk.com",
+    href: "https://mado.rndesk.day/",
+    host: "mado.rndesk.day",
     year: "2026",
     description:
       "リモートワーク中、ふと窓を見て少し癒やされたいと思ったところから作り始めたWebアプリです。スマホやPCの画面ではなく「窓」のように感じられるよう、映像のつながりや表示の仕方を調整し、画面を意識せず風景を眺められることにこだわっています。実装にはCodex、映像制作にはGoogle Flowと複数の画像・動画生成モデルを使いました。",
@@ -91,8 +91,8 @@ const projects = [
   },
   {
     name: "あなたの紋",
-    href: "https://kamon.rndesk.com/",
-    host: "kamon.rndesk.com",
+    href: "https://kamon.rndesk.day/",
+    host: "kamon.rndesk.day",
     year: "2026",
     description:
       "Claude Fable 5が気になり、リリースされたその日にClaude Codeで作って公開しました。名前を入れると、同じ名前からは毎回同じ家紋風の紋様が生まれます。実用性はほぼありませんが、Fable 5をまず一度使ってみるために作りました。",
@@ -210,7 +210,7 @@ export default function Home() {
         </header>
 
         <section className="hero" aria-labelledby="hero-title">
-          <p className="location">rndesk.com</p>
+          <p className="location">rndesk.day</p>
           <h1 id="hero-title">
             R.N. <span>/ Software Engineer</span>
           </h1>

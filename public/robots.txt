@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rndesk.com/sitemap.xml
+Sitemap: https://rndesk.day/sitemap.xml

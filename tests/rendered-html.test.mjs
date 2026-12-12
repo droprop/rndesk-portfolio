@@ -33,12 +33,14 @@ test("server-renders the RN Desk portfolio", async () => {
   const html = await response.text();
   assert.match(html, /<html lang="ja">/i);
   assert.match(html, /<title>RN Desk — R\.N\. \/ Software Engineer<\/title>/i);
-  assert.match(html, /<link rel="canonical" href="https:\/\/rndesk\.com\/"\/>/i);
+  assert.match(html, /<link rel="canonical" href="https:\/\/rndesk\.day\/"\/>/i);
   assert.match(html, /<meta property="og:site_name" content="RN Desk"\/>/i);
-  assert.match(html, /https:\/\/rndesk\.com\/og-rndesk-v3\.png/i);
-  assert.match(html, /<link rel="icon" href="https:\/\/rndesk\.com\/favicon\.svg" type="image\/svg\+xml"\/>/i);
-  assert.match(html, /<link rel="apple-touch-icon" href="https:\/\/rndesk\.com\/apple-touch-icon\.png"/i);
-  assert.match(html, /<link rel="manifest" href="https:\/\/rndesk\.com\/site\.webmanifest"\/>/i);
+  assert.match(html, /https:\/\/rndesk\.day\/og-rndesk-v4\.png/i);
+  assert.match(html, /<link rel="icon" href="https:\/\/rndesk\.day\/favicon\.svg" type="image\/svg\+xml"\/>/i);
+  assert.match(html, /<link rel="apple-touch-icon" href="https:\/\/rndesk\.day\/apple-touch-icon\.png"/i);
+  assert.match(html, /<link rel="manifest" href="https:\/\/rndesk\.day\/site\.webmanifest"\/>/i);
+  assert.match(html, /<p class="location">rndesk\.day<\/p>/i);
+  assert.doesNotMatch(html, /rndesk\.com/i);
   assert.match(html, /"@type":"ProfilePage"/i);
   assert.match(html, /https:\/\/www\.linkedin\.com\/in\/ryonishizaki\//i);
 
@@ -54,9 +56,9 @@ test("server-renders the RN Desk portfolio", async () => {
   }
 
   for (const url of [
-    "https://kondateboard.rndesk.com/",
-    "https://mado.rndesk.com/",
-    "https://kamon.rndesk.com/",
+    "https://kondateboard.rndesk.day/",
+    "https://mado.rndesk.day/",
+    "https://kamon.rndesk.day/",
   ]) {
     assert.match(html, new RegExp(url.replaceAll(".", "\\.")));
   }
@@ -70,8 +72,8 @@ test("ships the public domain discovery files", async () => {
     readFile(new URL("../public/favicon.svg", import.meta.url), "utf8"),
   ]);
 
-  assert.match(robots, /Sitemap: https:\/\/rndesk\.com\/sitemap\.xml/);
-  assert.match(sitemap, /<loc>https:\/\/rndesk\.com\/<\/loc>/);
+  assert.match(robots, /Sitemap: https:\/\/rndesk\.day\/sitemap\.xml/);
+  assert.match(sitemap, /<loc>https:\/\/rndesk\.day\/<\/loc>/);
   assert.equal(JSON.parse(manifest).name, "RN Desk");
   assert.match(favicon, /<title>RN Desk<\/title>/);
 });

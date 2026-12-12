@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://rndesk.com"),
+  metadataBase: new URL("https://rndesk.day"),
   title: {
     default: "RN Desk — R.N. / Software Engineer",
     template: "%s | RN Desk",
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description:
     "ソフトウェアエンジニア R.N. の個人サイト。個人で作ったものと、そのとき使った技術をまとめています。",
   applicationName: "RN Desk",
-  authors: [{ name: "R.N.", url: "https://rndesk.com" }],
+  authors: [{ name: "R.N.", url: "https://rndesk.day" }],
   creator: "R.N.",
   alternates: { canonical: "/" },
   manifest: "/site.webmanifest",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/og-rndesk-v3.png",
+        url: "/og-rndesk-v4.png",
         width: 1200,
         height: 630,
         alt: "RN Desk",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "RN Desk — R.N. / Software Engineer",
     description: "個人で作ったものと、そのとき使った技術をまとめています。",
-    images: ["/og-rndesk-v3.png"],
+    images: ["/og-rndesk-v4.png"],
   },
   icons: {
     icon: [
@@ -68,12 +68,12 @@ const profileJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   name: "RN Desk",
-  url: "https://rndesk.com/",
+  url: "https://rndesk.day/",
   inLanguage: "ja",
   mainEntity: {
     "@type": "Person",
     name: "R.N.",
-    url: "https://rndesk.com/",
+    url: "https://rndesk.day/",
     jobTitle: "Software Engineer",
     sameAs: [
       "https://www.linkedin.com/in/ryonishizaki/",

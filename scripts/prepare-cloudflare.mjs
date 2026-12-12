@@ -11,7 +11,7 @@ const config = JSON.parse(await readFile(source, "utf8"));
 delete config.legacy_env;
 delete config.topLevelName;
 config.name = "rndesk-portfolio";
-config.routes = [{ pattern: "rndesk.com", custom_domain: true }];
+config.routes = [{ pattern: "rndesk.day", custom_domain: true }];
 
 await writeFile(destination, `${JSON.stringify(config, null, 2)}\n`);
-console.log("Prepared Cloudflare deployment for https://rndesk.com");
+console.log("Prepared Cloudflare deployment for https://rndesk.day");

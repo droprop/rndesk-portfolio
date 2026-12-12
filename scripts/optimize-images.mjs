@@ -55,14 +55,14 @@ async function main() {
   }
 
   // OGP用の共有カードはページから読み込まないが、配信物なので圧縮する。
-  const ogCard = path.join(publicDir, "og-rndesk-v3.png");
+  const ogCard = path.join(publicDir, "og-rndesk-v4.png");
   const ogBefore = (await stat(ogCard)).size;
-  const ogTmp = path.join(publicDir, "og-rndesk-v3.tmp.png");
+  const ogTmp = path.join(publicDir, "og-rndesk-v4.tmp.png");
   await sharp(ogCard).png({ quality: 82, effort: 9, palette: true }).toFile(ogTmp);
   const ogAfter = (await stat(ogTmp)).size;
-  await rename(ogCard, path.join(srcDir, "og-rndesk-v3.png"));
+  await rename(ogCard, path.join(srcDir, "og-rndesk-v4.png"));
   await rename(ogTmp, ogCard);
-  console.log(`og-rndesk-v3.png\n  ${kb(ogBefore)} -> ${kb(ogAfter)}`);
+  console.log(`og-rndesk-v4.png\n  ${kb(ogBefore)} -> ${kb(ogAfter)}`);
   before += ogBefore;
   after += ogAfter;
 
