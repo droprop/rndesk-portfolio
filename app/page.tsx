@@ -118,8 +118,8 @@ const projects = [
     },
     screens: [
       {
-        src: "/projects/montsuzuri-main.webp",
-        alt: "漆黒と金箔テーマで生成された紋綴の家紋表示画面",
+        src: "/projects/montsuzuri-indigo.webp",
+        alt: "深藍と蒼海テーマで生成された紋綴の家紋表示画面",
         width: 540,
         height: 1200,
       },

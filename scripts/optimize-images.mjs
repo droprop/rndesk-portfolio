@@ -18,7 +18,7 @@ const targets = [
   { file: "projects/kondate-menu.png", width: 540, kind: "phone" },
   { file: "projects/mado-active.png", width: 540, kind: "phone" },
   { file: "projects/mado-idle.png", width: 540, kind: "phone" },
-  { file: "projects/montsuzuri-main.png", width: 540, kind: "phone" },
+  { file: "projects/montsuzuri-indigo.png", width: 540, kind: "phone" },
   { file: "projects/montsuzuri-theme.png", width: 540, kind: "phone" },
 ];
 

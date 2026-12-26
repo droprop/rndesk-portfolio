@@ -114,7 +114,7 @@ test("keeps product artwork and phone screens as separate responsive assets", as
     "/projects/mado-active.webp",
     "/projects/mado-idle.webp",
     "/projects/montsuzuri-cover.webp",
-    "/projects/montsuzuri-main.webp",
+    "/projects/montsuzuri-indigo.webp",
     "/projects/montsuzuri-theme.webp",
   ]) {
     assert.match(page, new RegExp(asset.replaceAll(".", "\\.")));
