@@ -51,17 +51,18 @@ test("server-renders the RN Desk portfolio", async () => {
   assert.match(head, /display=swap/);
   assert.match(head, /<link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossorigin/);
 
-  for (const project of ["こんだてボード", "Mado", "あなたの紋"]) {
+  for (const project of ["こんだてボード", "Mado", "紋綴"]) {
     assert.match(html, new RegExp(project));
   }
 
   for (const url of [
     "https://kondateboard.rndesk.day/",
     "https://mado.rndesk.day/",
-    "https://kamon.rndesk.day/",
+    "https://montsuzuri.rndesk.day/",
   ]) {
     assert.match(html, new RegExp(url.replaceAll(".", "\\.")));
   }
+  assert.doesNotMatch(html, /kamon\.rndesk/i);
 });
 
 test("ships the public domain discovery files", async () => {
@@ -112,9 +113,9 @@ test("keeps product artwork and phone screens as separate responsive assets", as
     "/projects/mado-og.webp",
     "/projects/mado-active.webp",
     "/projects/mado-idle.webp",
-    "/projects/kamon-og.webp",
-    "/projects/kamon-input.webp",
-    "/projects/kamon-result.webp",
+    "/projects/montsuzuri-cover.webp",
+    "/projects/montsuzuri-main.webp",
+    "/projects/montsuzuri-theme.webp",
   ]) {
     assert.match(page, new RegExp(asset.replaceAll(".", "\\.")));
   }
@@ -148,7 +149,8 @@ test("keeps product artwork and phone screens as separate responsive assets", as
   assert.doesNotMatch(page, /Google Apps Script/);
   assert.doesNotMatch(page, /公開後の運用・保守・改善/);
   assert.doesNotMatch(page, /実用性はありません/);
-  assert.match(page, /Claude Fable 5/);
+  assert.match(page, /Gemini Neon/);
+  assert.match(page, /WebGL2/);
   assert.doesNotMatch(page, /~\/desk\//);
   assert.doesNotMatch(page, /folder:/);
   assert.doesNotMatch(page, /visual-number|project-index|01 \/ 03/);

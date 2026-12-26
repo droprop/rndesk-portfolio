@@ -90,41 +90,44 @@ const projects = [
     ],
   },
   {
-    name: "あなたの紋",
-    href: "https://kamon.rndesk.day/",
-    host: "kamon.rndesk.day",
+    name: "紋綴",
+    href: "https://montsuzuri.rndesk.day/",
+    host: "montsuzuri.rndesk.day",
     year: "2026",
     description:
-      "Claude Fable 5が気になり、リリースされたその日にClaude Codeで作って公開しました。名前を入れると、同じ名前からは毎回同じ家紋風の紋様が生まれます。実用性はほぼありませんが、Fable 5をまず一度使ってみるために作りました。",
+      "Claude Codeで公開した家紋生成アプリをベースに、Gemini Neonを試すついでにGoogle Antigravityで中身を作り直しました。名前や好きな言葉を入れると、同じ入力から毎回同じ紋様が生まれます。12種の伝統紋様とWebGL2の流体演出を組み合わせ、SVGや透過PNGとして保存できるようにしています。",
     tools: [
+      "Google Antigravity",
+      "Gemini Neon",
       "Claude Code",
-      "Claude Fable 5",
       "TypeScript",
+      "WebGL2",
       "SVG",
-      "Web Animations API",
+      "GSAP",
+      "Web Audio API",
       "Vite",
       "Vitest",
       "Vercel",
     ],
-    theme: "kamon",
+    theme: "montsuzuri",
     og: {
-      src: "/projects/kamon-og.webp",
-      alt: "名前から家紋風の紋様を生成する あなたの紋",
+      src: "/projects/montsuzuri-cover.webp",
+      alt: "名前や言葉から家紋風の紋様を生成する 紋綴",
       width: 1030,
-      height: 541,
+      height: 579,
     },
     screens: [
       {
-        src: "/projects/kamon-input.webp",
-        alt: "あなたの紋の名前入力画面",
-        width: 430,
-        height: 932,
+        src: "/projects/montsuzuri-main.webp",
+        alt: "漆黒と金箔テーマで生成された紋綴の家紋表示画面",
+        width: 540,
+        height: 1200,
       },
       {
-        src: "/projects/kamon-result.webp",
-        alt: "あなたの紋で生成された家紋風の紋様",
-        width: 415,
-        height: 899,
+        src: "/projects/montsuzuri-theme.webp",
+        alt: "和紙と水墨テーマに切り替えた紋綴の家紋表示画面",
+        width: 540,
+        height: 1200,
       },
     ],
   },
@@ -173,13 +176,13 @@ const skillGroups = [
 const aiDevelopment = [
   { project: "こんだてボード", agent: "Antigravity", model: "Gemini" },
   { project: "Mado", agent: "Codex", model: "GPT" },
-  { project: "あなたの紋", agent: "Claude Code", model: "Claude" },
+  { project: "紋綴", agent: "Claude Code / Antigravity", model: "Claude / Gemini" },
 ] as const;
 
 const deployment = [
   { project: "こんだてボード", service: "Firebase Hosting / GitHub Pages" },
   { project: "Mado", service: "Cloudflare Pages / R2" },
-  { project: "あなたの紋", service: "Vercel" },
+  { project: "紋綴", service: "Vercel" },
 ] as const;
 
 const profileLinks = [

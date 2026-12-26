@@ -13,13 +13,13 @@ const srcDir = path.join(root, "designs", "assets-src");
 const targets = [
   { file: "projects/kondate-og.png", width: 1030, kind: "og" },
   { file: "projects/mado-og.jpg", width: 1030, kind: "og" },
-  { file: "projects/kamon-og.png", width: 1030, kind: "og" },
+  { file: "projects/montsuzuri-cover.png", width: 1030, kind: "og" },
   { file: "projects/kondate-school.png", width: 540, kind: "phone" },
   { file: "projects/kondate-menu.png", width: 540, kind: "phone" },
   { file: "projects/mado-active.png", width: 540, kind: "phone" },
   { file: "projects/mado-idle.png", width: 540, kind: "phone" },
-  { file: "projects/kamon-input.png", width: 540, kind: "phone" },
-  { file: "projects/kamon-result.png", width: 540, kind: "phone" },
+  { file: "projects/montsuzuri-main.png", width: 540, kind: "phone" },
+  { file: "projects/montsuzuri-theme.png", width: 540, kind: "phone" },
 ];
 
 const kb = (bytes) => `${(bytes / 1024).toFixed(1)} KB`;
