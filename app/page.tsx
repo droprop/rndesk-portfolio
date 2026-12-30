@@ -76,16 +76,16 @@ const projects = [
     },
     screens: [
       {
-        src: "/projects/mado-active.webp",
-        alt: "時計や天気を表示したMadoの操作画面",
+        src: "/projects/mado-suiban.webp",
+        alt: "時計やカレンダーを表示したMadoの操作画面",
         width: 540,
-        height: 1200,
+        height: 1170,
       },
       {
-        src: "/projects/mado-idle.webp",
-        alt: "滝の風景だけを表示したMadoの待機画面",
+        src: "/projects/mado-falls.webp",
+        alt: "時計と滝の風景を表示したMadoの待機画面",
         width: 540,
-        height: 1200,
+        height: 1170,
       },
     ],
   },
